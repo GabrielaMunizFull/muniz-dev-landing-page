@@ -249,3 +249,5 @@
   }
   .hero-sub { font-size: 16px; }
 }
+
+.hero h1 {font-size:clamp(30px, 8.8vw, 68px); text-wrap:balance}

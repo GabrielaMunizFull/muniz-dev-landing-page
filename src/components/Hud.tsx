@@ -81,7 +81,7 @@ export function Hud() {
   return (
     <header className="hud">
       <div className="hud-rail">
-        <a className="hud-mark glitch" data-text="MUNIZ.DEV" href="#main">
+        <a className="hud-mark" data-text="MUNIZ.DEV" href="#main">
           MUNIZ.DEV
         </a>
 
@@ -95,7 +95,7 @@ export function Hud() {
           aria-label="Selecionar seção"
         >
           <span className="bars-ico" aria-hidden="true" />
-          <span className="hud-open-label">LEVEL&nbsp;SELECT</span>
+          <span className="hud-open-label">MENU</span>
         </button>
 
         <div className="hud-rail-actions">
@@ -110,13 +110,13 @@ export function Hud() {
           </button>
           <a
             className="hud-coin"
-            href={whatsappUrl}
+            href={whatsappUrl} data-umami-event="whatsapp_Hud"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Falar no WhatsApp"
           >
             <span className="coin-ico" aria-hidden="true" />
-            <span className="hud-coin-label">INSERT&nbsp;COIN</span>
+            <span className="hud-coin-label">WhatsApp</span>
           </a>
         </div>
       </div>
@@ -132,7 +132,7 @@ export function Hud() {
               type="button"
               className="hud-panel-close"
               onClick={() => setOpen(false)}
-              aria-label="Fechar Level Select"
+              aria-label="Fechar menu"
             >
               ✕
             </button>

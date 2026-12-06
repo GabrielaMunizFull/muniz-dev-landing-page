@@ -48,7 +48,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
 
         {project.stack && project.stack.length > 0 && (
           <div className="project-equipped">
-            <span className="project-equipped-label">EQUIPPED</span>
+            <span className="project-equipped-label">TECNOLOGIAS</span>
             <ul>
               {project.stack.map((tech) => (
                 <li key={tech}>{tech}</li>

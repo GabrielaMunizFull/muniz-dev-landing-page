@@ -222,3 +222,19 @@
     grid-template-columns: 1fr;
   }
 }
+
+.clinic-demo {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+  gap:2rem; align-items:center; padding:clamp(20px,4vw,48px);
+  border:1px solid #585174; background:#141427; margin-bottom:2rem;
+  scroll-margin-top:90px; color:#f7f5ff; font: 1rem/1.55 system-ui,sans-serif;
+}
+.clinic-demo small,.clinic-demo a {color:#68efdf}
+.clinic-demo h3 {font:700 clamp(22px,3vw,36px)/1.16 system-ui;margin:.6rem 0}
+.clinic-demo p {margin:.8rem 0;color:#dedbed}
+.clinic-demo a {text-decoration:underline}
+.clinic-demo button {padding:.7rem 1.1rem;min-height:44px;margin-right:.6rem;border:1px solid #aaa1ca;color:white;background:#252440;font:600 1rem system-ui;cursor:pointer}
+.clinic-demo button[aria-pressed=true] {background:#68efdf;color:#111122}
+.clinic-demo [role=status] {min-height:4.7em}
+.project-card .project-scan {display:none}

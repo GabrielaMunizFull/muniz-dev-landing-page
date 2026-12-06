@@ -6,7 +6,7 @@ import './Como.css';
 
 export function Como() {
   return (
-    <Stage id="fase" kicker="STAGE 2" title="COMO A FASE FUNCIONA">
+    <Stage id="fase" kicker="STAGE 4" title="COMO TRABALHO">
       <Reveal>
         <div className="steps-grid">
           <div className="steps-line" />

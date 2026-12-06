@@ -5,7 +5,7 @@ import './Sobre.css';
 
 export function Sobre() {
   return (
-    <Stage id="player" kicker="STAGE 1" title="QUEM É O PLAYER">
+    <Stage id="player" kicker="STAGE 3" title="SOBRE MIM">
       <TerminalWindow command="cat sobre.md" fileName="sobre.md">
         <p>
           Sou desenvolvedora full stack com experiência em <strong>frontend, backend,

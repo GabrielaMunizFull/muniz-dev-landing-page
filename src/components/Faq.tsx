@@ -14,7 +14,7 @@ export function Faq() {
   }
 
   return (
-    <Stage id="faq" kicker="CONTINUE?" title="DÚVIDAS ANTES DO START">
+    <Stage id="faq" kicker="CONTINUE?" title="DÚVIDAS FREQUENTES">
       <Reveal>
         <div className="faq-list">
           {faq.map((item, i) => {

@@ -6,7 +6,7 @@ import './Servicos.css';
 
 export function Servicos() {
   return (
-    <Stage id="arsenal" kicker="STAGE 4" title="ARSENAL">
+    <Stage id="arsenal" kicker="STAGE 2" title="SOLUÇÕES">
       <p className="services-intro">
         Atendo desde projetos do zero até melhorias em sistemas existentes — com
         atenção ao prazo, ao código e ao usuário final.

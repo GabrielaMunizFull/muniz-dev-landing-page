@@ -8,16 +8,15 @@ export function InsertCoin() {
   return (
     <section id="insert-coin" className="insert-coin" aria-labelledby="insert-coin-title">
       <Reveal>
-        <p className="ic-kicker">FINAL BOSS</p>
-        <h2 className="ic-title" id="insert-coin-title">INSERT COIN</h2>
+        <p className="ic-kicker">CONVERSA INICIAL</p>
+        <h2 className="ic-title" id="insert-coin-title">CONTATO</h2>
         <p className="ic-lede">
-          Pronto pra dar start no seu projeto? Me chama no WhatsApp e eu retorno
-          em até 24 horas com uma avaliação inicial gratuita.
+          O que sua equipe precisa melhorar? Me conte como o processo funciona hoje e quais ferramentas vocês usam. Pode começar com um exemplo.
         </p>
 
         <a
           className="ic-cta"
-          href={whatsappUrl}
+          href={whatsappUrl} data-umami-event="whatsapp_InsertCoin"
           target="_blank"
           rel="noopener noreferrer"
         >

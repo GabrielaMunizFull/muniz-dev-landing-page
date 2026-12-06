@@ -7,7 +7,7 @@ import { TechMarquee } from './TechMarquee';
 import { whatsappUrl } from '../data/content';
 import './TitleScreen.css';
 
-const titleWords = ['CÓDIGO', 'QUE', 'RESOLVE', 'DE', 'VERDADE'];
+const titleWords = ['SISTEMAS', 'SOB', 'MEDIDA', 'E', 'AUTOMAÇÃO'];
 
 /**
  * "Power-on" retro. Só monta no cliente, depois da hidratação — o HTML do SSR
@@ -46,7 +46,7 @@ function useBootFlash() {
 
 function Title() {
   return (
-    <h1 className="glitch" data-text={titleWords.join(' ')}>
+    <h1>
       {titleWords.map((word, i) => (
         <span className="word-reveal" key={word}>
           <span className="word-in" style={{ '--wi': i } as CSSProperties}>{word}</span>
@@ -116,20 +116,19 @@ export function TitleScreen() {
           </div>
           <Title />
           <p className="hero-sub">
-            Desenvolvimento full stack end-to-end — do banco de dados à interface —
-            com foco em entrega real, código limpo e tecnologia que escala.
+            Sou Gabriela Muniz. Crio sistemas e evoluo os que sua equipe já usa. Conecto atendimento, agenda e cobrança para vocês não precisarem digitar os mesmos dados em várias ferramentas.
           </p>
           <div className="hero-actions">
             <a
-              href={whatsappUrl}
+              href={whatsappUrl} data-umami-event="whatsapp_TitleScreen"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"
             >
-              COMEÇAR PROJETO <span className="btn-icon" aria-hidden="true" />
+              FALAR NO WHATSAPP <span className="btn-icon" aria-hidden="true" />
             </a>
             <a href="#projetos" className="btn btn-ghost">
-              VER TRABALHOS
+              VER SISTEMAS
             </a>
           </div>
         </div>
