@@ -27,14 +27,14 @@ export const hudStats = [
 
 /** Manifesto de navegação — cada seção é uma "stage". `id` casa com o id da <section>. */
 export const stages = [
-  { id: 'player', kicker: 'STAGE 1', title: 'QUEM É O PLAYER' },
-  { id: 'fase', kicker: 'STAGE 2', title: 'COMO A FASE FUNCIONA' },
-  { id: 'projetos', kicker: 'STAGE 3', title: 'PROJETOS' },
-  { id: 'arsenal', kicker: 'STAGE 4', title: 'ARSENAL' },
+  { id: 'projetos', kicker: 'STAGE 1', title: 'PROJETOS' },
+  { id: 'arsenal', kicker: 'STAGE 2', title: 'SOLUÇÕES' },
+  { id: 'player', kicker: 'STAGE 3', title: 'SOBRE MIM' },
+  { id: 'fase', kicker: 'STAGE 4', title: 'COMO TRABALHO' },
   { id: 'repos', kicker: 'BONUS', title: 'REPOSITÓRIOS' },
   { id: 'parceiros', kicker: 'CO-OP', title: 'PARCEIROS' },
-  { id: 'faq', kicker: 'CONTINUE?', title: 'DÚVIDAS ANTES DO START' },
-  { id: 'insert-coin', kicker: 'FINAL BOSS', title: 'INSERT COIN' },
+  { id: 'faq', kicker: 'CONTINUE?', title: 'DÚVIDAS FREQUENTES' },
+  { id: 'insert-coin', kicker: 'CONVERSA INICIAL', title: 'CONTATO' },
 ];
 
 export const stack = [
@@ -70,13 +70,33 @@ export interface Project {
   imageAlt?: string;
   /** Vídeo local mp4. Tem prioridade sobre image e mostra botão de play. */
   videoUrl?: string;
-  /** Techs "equipadas" no projeto — chips EQUIPPED no card. */
+  /** Techs "equipadas" no projeto — chips TECNOLOGIAS no card. */
   stack?: string[];
   /** Uma linha de "resultado" — o veredito do card. */
   verdict?: string;
 }
 
 export const projects: Project[] = [
+  {
+    id: 1,
+    title: 'CUIDARIS',
+    description: 'SaaS de gestão pra clínicas: agenda semanal com validação de horário, cadastro de pacientes e profissionais, controle financeiro e emissão de recibo em PDF.',
+    image: projetoCuidaris,
+    imageAlt: 'Página inicial do SaaS Cuidaris',
+    siteUrl: 'https://cuidaris-web.vercel.app/',
+    stack: ['REACT', 'NODE.JS', 'POSTGRESQL', 'SAAS', 'PDF'],
+    verdict: 'Projeto autoral de gestão para clínicas.',
+  },
+  {
+    id: 4,
+    title: 'FECHOU',
+    description: 'Plataforma que facilita a contratação entre freelancers e clientes, do briefing à proposta em PDF.',
+    image: projetoFechou,
+    imageAlt: 'Página inicial da plataforma Fechou',
+    siteUrl: 'https://fechou-one.vercel.app/',
+    stack: ['REACT', 'NODE.JS', 'SAAS', 'PDF', 'PIX'],
+    verdict: 'Plataforma no ar, do briefing ao pagamento.',
+  },
   {
     id: 5,
     title: 'NEXUS CONTABILIDADE',
@@ -106,26 +126,6 @@ export const projects: Project[] = [
     siteUrl: 'https://victoria-social-media-site.vercel.app/',
     stack: ['REACT', 'TYPESCRIPT', 'LANDING PAGE', 'CONVERSÃO'],
     verdict: 'No ar, pronta pra converter.',
-  },
-  {
-    id: 1,
-    title: 'CUIDARIS',
-    description: 'SaaS de gestão pra clínicas: agenda semanal com validação de horário, cadastro de pacientes e profissionais, controle financeiro e emissão de recibo em PDF.',
-    image: projetoCuidaris,
-    imageAlt: 'Página inicial do SaaS Cuidaris',
-    siteUrl: 'https://cuidaris-web.vercel.app/',
-    stack: ['REACT', 'NODE.JS', 'POSTGRESQL', 'SAAS', 'PDF'],
-    verdict: 'SaaS completo, clínicas usando no dia a dia.',
-  },
-  {
-    id: 4,
-    title: 'FECHOU',
-    description: 'Plataforma que facilita a contratação entre freelancers e clientes, do briefing à proposta em PDF.',
-    image: projetoFechou,
-    imageAlt: 'Página inicial da plataforma Fechou',
-    siteUrl: 'https://fechou-one.vercel.app/',
-    stack: ['REACT', 'NODE.JS', 'SAAS', 'PDF', 'PIX'],
-    verdict: 'Plataforma no ar, do briefing ao pagamento.',
   },
   {
     id: 8,
@@ -158,6 +158,8 @@ export const projects: Project[] = [
 ];
 
 export const services = [
+  { icon: '⚙️', title: 'EVOLUÇÃO DE SISTEMAS', description: 'Reviso o código e a arquitetura do seu protótipo ou sistema para definir o que aproveitar e implementar a próxima etapa.' },
+  { icon: '🔄', title: 'AUTOMAÇÃO DE PROCESSOS', description: 'Integro atendimento, cadastros e cobranças, com alertas para a equipe quando uma etapa exige atenção.' },
   { icon: '🖥️', title: 'DESENVOLVIMENTO FRONTEND', description: 'Interfaces modernas, responsivas e acessíveis com React, HTML/CSS e boas práticas de UX.' },
   { icon: '⚙️', title: 'DESENVOLVIMENTO BACKEND', description: 'APIs robustas, regras de negócio sólidas e arquitetura pensada para escalar com Node.js, Java/Spring e Python.' },
   { icon: '🔗', title: 'INTEGRAÇÕES & APIS', description: 'Conexão com sistemas externos, gateways de pagamento, ERPs, plataformas SaaS e qualquer API REST.' },
