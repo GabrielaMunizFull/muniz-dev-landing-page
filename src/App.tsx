@@ -22,11 +22,11 @@ function App() {
       <Hud />
       <main id="main" tabIndex={-1}>
         <TitleScreen />
+        <Projetos />
+        <Servicos />
         <Sobre />
         <Como />
-        <Projetos />
         <GithubRepos />
-        <Servicos />
         <Parceiros />
         <Faq />
         <InsertCoin />
